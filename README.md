@@ -92,6 +92,16 @@ The project is deployed on Google Cloud Run:
 
 **https://bq-data-agent-921683012237.asia-south1.run.app**
 
+##Screeshots
+<img width="1888" height="981" alt="image" src="https://github.com/user-attachments/assets/ee2fb9dc-462b-4f7d-8a60-a4565a484578" />
+
+<img width="1897" height="936" alt="image" src="https://github.com/user-attachments/assets/f49ce78c-5d8f-45e0-93a1-b99c0d032be0" /> 
+
+<img width="1889" height="772" alt="Screenshot 2026-08-14 172700" src="https://github.com/user-attachments/assets/a514f9a2-b790-4ee1-94c5-397e3f5904ab" />
+<img width="1897" height="936" alt="image" src="https://github.com/user-attachments/assets/7a99e3bb-941e-4e9c-83b6-46efeaa61b83" />
+
+
+
 ## 📂 Project Structure
 
 ```text
