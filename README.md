@@ -53,6 +53,39 @@ Natural Language Response
 
 This workflow makes the agent more reliable because it does not assume a fixed database structure. It can adapt when new tables or columns are added to the datasets.
 
+#### 🧪 Testing & Sample Queries
+
+The BigQuery Data Agent was tested using natural-language business queries across different analytical scenarios.
+
+| Category                 | Sample Queries                                                                                                                                                                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 🔍 **Data Discovery**    | • What data do you have?<br>• What datasets are available?<br>• What tables are available?<br>• What columns are available?<br>• Can you explain the schema?<br>• What time period does the data cover?                                          |
+| 🚲 **Station Analysis**  | • Which stations have the highest number of trips?<br>• What are the top 10 busiest stations?<br>• Which stations have the highest departures?<br>• Which stations have the highest arrivals?<br>• Which stations have the lowest activity?      |
+| 🕐 **Time Analysis**     | • What are the busiest hours?<br>• When is bike traffic highest?<br>• What day has the highest number of trips?<br>• Are weekdays or weekends busier?<br>• Which stations are busiest in the morning/evening?                                    |
+| 📍 **Location Analysis** | • Which neighborhoods have the highest bike traffic?<br>• Which areas have consistently high activity?<br>• Which stations are near major activity centers?<br>• Which areas are suitable for a coffee truck?                                    |
+| ☕ **Business Analysis**  | • Which stations have the highest potential customer traffic?<br>• Which locations would maximize our customer base?<br>• What are the best 3 locations for coffee trucks?<br>• What data supports the recommendation?                           |
+| 📊 **Comparison**        | • Compare the top 5 busiest stations.<br>• Compare weekday vs weekend traffic.<br>• Compare morning vs evening traffic.<br>• Which station has the most consistent traffic?                                                                      |
+| 📈 **Trend Analysis**    | • How has station usage changed over time?<br>• Which stations have grown the most?<br>• Which stations have declining usage?<br>• Are there seasonal patterns?                                                                                  |
+| 💰 **Decision Making**   | • If we can open one coffee truck, where should it go?<br>• If we can open three, which locations should we choose?<br>• What are the risks?<br>• What additional data would improve the recommendation?<br>• What is your final recommendation? |
+
+### ⭐ Featured Demo Query
+
+> **"We have a budget for 3 coffee trucks. We want to find the best city bike stations to place our coffee trucks. What data do you have?"**
+
+This query demonstrates the agent's ability to **discover available data, understand the schema, analyze relevant information, and support data-driven business decisions.**
+
+### 🎯 Testing Goals
+
+| Test Area                  | What We Validate                                                  |
+| -------------------------- | ----------------------------------------------------------------- |
+| **Schema Discovery**       | Agent can identify available datasets, tables, and columns        |
+| **Natural Language → SQL** | Agent can translate business questions into SQL queries           |
+| **Data Analysis**          | Agent can aggregate, filter, compare, and analyze data            |
+| **Trend Detection**        | Agent can identify patterns over time                             |
+| **Business Insights**      | Agent can turn analytical results into actionable recommendations |
+| **Dynamic Data Handling**  | Agent can adapt to available datasets and schema changes          |
+
+
 ## ☁️ Live Deployment
 
 The project is deployed on Google Cloud Run:
